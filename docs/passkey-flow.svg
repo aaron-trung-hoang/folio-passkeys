@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" role="img" aria-labelledby="title desc">
+  <title id="title">Folio sign-in with a nearby iPhone</title>
+  <desc id="desc">After registration, the browser requests a single-use challenge. The user scans the QR code and approves on their nearby phone. The browser forwards the signed assertion to Folio. After verification, Folio returns the session cookie and the user's notes.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 10 5 0 10 2 5Z" fill="#294577"/>
+    </marker>
+    <style>
+      text { font-family: Arial, sans-serif; font-size: 19px; fill: #20335c; text-anchor: middle; }
+      .label { font-weight: bold; fill: #fff; font-size: 20px; }
+      .small { font-size: 17px; fill: #51617d; }
+      .step { fill: #89511c; font-weight: bold; }
+      .arrow { stroke: #294577; stroke-width: 2.4; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1000" height="640" rx="22" fill="#faf9f5"/>
+  <g fill="#233962">
+    <rect x="28" y="30" width="180" height="62" rx="12"/>
+    <rect x="387" y="30" width="226" height="62" rx="12"/>
+    <rect x="786" y="30" width="192" height="62" rx="12"/>
+  </g>
+  <g stroke="white" stroke-width="2" fill="none" stroke-linecap="round">
+    <rect x="57" y="46" width="17" height="29" rx="3"/>
+    <path d="M64 71h3M414 70V50h30v20ZM411 74h36"/>
+    <rect x="809" y="48" width="25" height="11" rx="2"/>
+    <rect x="809" y="63" width="25" height="11" rx="2"/>
+    <path d="M814 53h2m-2 15h2"/>
+  </g>
+  <text class="label" x="133" y="68">iPhone</text>
+  <text class="label" x="523" y="68">Web browser</text>
+  <text class="label" x="908" y="68">Folio server</text>
+  <path d="M118 92V594M500 92V594M882 92V594" stroke="#b1bdce" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="691" y="135"><tspan class="step">1.&#160;</tspan>Request sign-in options</text>
+  <path class="arrow" d="M500 151H880"/>
+  <text x="691" y="196"><tspan class="step">2.&#160;</tspan>Send a one-time challenge</text>
+  <path class="arrow" d="M882 212H502"/>
+  <text x="309" y="256"><tspan class="step">3.&#160;</tspan>Show the QR code to scan</text>
+  <path class="arrow" d="M500 272H120"/>
+  <rect x="43" y="293" width="532" height="78" rx="12" fill="#f7e9d2"/>
+  <text x="309" y="324" class="step">Bluetooth checks that the phone is nearby.</text>
+  <text x="309" y="350" class="small">Approve with Face ID, Touch ID, or the phone passcode.</text>
+  <text x="309" y="410"><tspan class="step">4.&#160;</tspan>Return the signed assertion</text>
+  <path class="arrow" d="M118 426H498"/>
+  <text x="691" y="470"><tspan class="step">5.&#160;</tspan>Forward the assertion to Folio</text>
+  <path class="arrow" d="M500 486H880"/>
+  <rect x="628" y="504" width="339" height="44" rx="10" fill="#e4eaf4"/>
+  <text x="797" y="532" class="small">Folio verifies the assertion and account.</text>
+  <text x="691" y="580"><tspan class="step">6.&#160;</tspan>Return a session cookie and notes</text>
+  <path class="arrow" d="M882 596H502"/>
+  <g fill="#294577">
+    <circle cx="500" cy="151" r="4"/><circle cx="882" cy="212" r="4"/>
+    <circle cx="500" cy="272" r="4"/><circle cx="118" cy="426" r="4"/>
+    <circle cx="500" cy="486" r="4"/><circle cx="882" cy="596" r="4"/>
+  </g>
+</svg>
